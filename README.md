@@ -38,6 +38,8 @@ npm start
 
 *At the moment, you also need to have a MongoDB server running.*
 
+*You need to enable host networking if you're using Docker Desktop.*
+
 - Clone the repository
 
 ```bash
